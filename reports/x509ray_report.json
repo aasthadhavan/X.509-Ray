@@ -1,0 +1,22 @@
+[
+  {
+    "target": "github.com",
+    "status": "TRUSTED",
+    "grade": "A+",
+    "subject": "commonName=github.com",
+    "issuer": "countryName=GB, organizationName=Sectigo Limited, commonName=Sectigo Public Server Authentication CA DV E36",
+    "sans": [
+      "github.com",
+      "www.github.com"
+    ],
+    "not_before": "Oct 30 00:00:00 2026 GMT",
+    "not_after": "Jan 27 23:59:59 2027 GMT",
+    "lifespan_days": 89,
+    "days_left": 59,
+    "ca_browser_compliant_200d": true,
+    "tls": "TLSv1.3",
+    "cipher": "TLS_AES_128_GCM_SHA256",
+    "cipher_bits": 128,
+    "sha256": "7D:C4:D8:5C:F1:E3:10:97:12:25:BC:9A:92:57:67:90:43:A2:43:D7:0A:3C:C2:A9:1C:C5:D3:89:89:2C:27:76"
+  }
+]

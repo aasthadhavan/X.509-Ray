@@ -1,0 +1,14 @@
+[
+  {
+    "target": "expired.badssl.com",
+    "status": "REJECTED",
+    "grade": "F",
+    "reason": "certificate has expired",
+    "verify_code": 10,
+    "tls": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+    "cipher_bits": 128,
+    "sha256": "BA:10:5C:E0:2B:AC:76:88:8E:CE:E4:7C:D4:EB:79:41:65:3E:9A:C9:93:B6:1B:2E:B3:DC:C8:20:14:D2:1B:4F",
+    "fallback_error": null
+  }
+]
